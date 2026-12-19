@@ -1,0 +1,35 @@
+main h1{margin:0;font-size:clamp(32px,4vw,56px)}
+#metrics,#prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0}
+#metrics div{background:#e9efdd;border-radius:18px;padding:24px}
+#metrics div:first-child{background:var(--green);color:white}
+#metrics h3{margin-top:10px;font-size:32px}
+.tabs{border-bottom:1px solid var(--line);padding:12px 0}
+.tabs button[aria-pressed]{background:transparent;border-radius:12px}
+.tabs button[aria-pressed=true]{background:var(--green);color:white}
+#records{display:grid;gap:14px}
+#records img{width:78px}
+#records .row,.tabs,main>.row{flex-wrap:wrap}
+.panel{overflow-wrap:anywhere}
+.panel small{color:#735338}
+.panel summary{cursor:pointer;font-weight:bold;padding:8px 0}
+.panel p{margin:8px 0}
+.line{flex:1;min-width:160px}
+.line strong{font-size:18px}
+#message{margin:12px 0}
+dialog{border:none;border-radius:20px;color:var(--green);width:min(550px,94%);padding:24px}
+dialog::backdrop{background:#10271899}
+dialog label{margin:10px 0}
+dialog input[type=checkbox]{width:auto;display:inline;accent-color:var(--green)}
+dialog .pair,#prices{gap:10px;margin:0}
+#prices input{padding:9px}
+#error,[role=alert]{color:#992c10}
+@media(max-width:640px){
+#metrics{gap:6px}
+#metrics div{padding:12px 8px;font-size:13px}
+#metrics h3{font-size:19px;overflow-wrap:anywhere}
+main button{padding:10px 13px;font-size:14px}
+#records .panel{padding:14px}
+#records img{width:48px}
+.filters input{flex-basis:100%}
+dialog .pair{gap:0}
+}

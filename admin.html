@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NutriCura | Store dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+  <script defer src="js/products.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/admin.js"></script>
+</head>
+<body>
+<header></header>
+<main class="wrap section">
+  <div class="row"><h1>Store dashboard</h1><button id="refresh">Refresh ↻</button></div>
+  <div id="metrics"></div>
+  <div class="row tabs">
+    <div><button id="orders">Orders</button><button id="products">Products</button></div>
+    <button id="create" hidden>+ Add product</button>
+  </div>
+  <div class="filters">
+    <input type="search" id="query" aria-label="Search">
+    <select id="filter" aria-label="Filter records"></select>
+  </div>
+  <div role="status" id="message">Loading store…</div>
+  <div id="records"></div>
+</main>
+<dialog>
+  <form id="editor">
+    <div class="row"><h3 id="heading">Edit product</h3><button type="button" class="plain" id="close" aria-label="Close">✕</button></div>
+    <label>Product name<input name="title" minlength="2" maxlength="60" required></label>
+    <div class="pair">
+      <label>Category<select name="category"><option value="Seeds">Edible Seeds</option><option value="Fruits">Dry Fruits</option></select></label>
+      <label>Product photo<select name="image"></select></label>
+    </div>
+    <div id="prices"></div>
+    <label>Description<textarea name="description" minlength="2" maxlength="700" required></textarea></label>
+    <label>Health benefits<textarea name="benefits" minlength="2" maxlength="400" required></textarea></label>
+    <label>Shelf life<input name="life" required minlength="2" maxlength="90"></label>
+    <label><input type="checkbox" name="active"> Available in shop</label>
+    <label><input type="checkbox" name="best"> Show in Best Sellers</label>
+    <p role="alert"></p>
+    <button id="save">Save product</button>
+  </form>
+</dialog>
+<footer></footer>
+</body>
+</html>

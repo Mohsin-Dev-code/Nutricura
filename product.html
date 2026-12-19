@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NutriCura | Product</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/products.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/product.js"></script>
+  <script defer src="vendor/three.min.js"></script>
+  <script defer src="js/three-scene.js"></script>
+</head>
+<body>
+<header></header>
+<main class="wrap section">
+<div class="pair">
+  <div class="viewer"><img id="photo" alt=""><div id="model" hidden></div><button id="toggle" hidden>Show photo</button></div>
+  <div>
+    <a href="shop.html">← Back to shop</a>
+    <h1 id="name"></h1>
+    <p id="description"></p>
+    <h3 id="price"></h3>
+    <label>Weight<select id="weight"></select></label>
+    <div class="purchase">
+      <div class="step"><button aria-label="Decrease" id="less">−</button><output>1</output><button aria-label="Increase" id="more">+</button></div>
+      <button id="add">Add to Cart</button>
+    </div>
+    <div role="status" id="added"></div>
+    <p><strong>Health benefits</strong><br><span id="benefits"></span></p>
+    <p><strong>Storage tips</strong><br>Seal tightly and keep cool, dry and away from sunlight. Refrigerate after opening.</p>
+    <p><strong>Estimated shelf life</strong><br><span id="life"></span> unopened. Check the pack for its best-before date.</p>
+  </div>
+</div>
+</main>
+<footer></footer>
+</body>
+</html>
+

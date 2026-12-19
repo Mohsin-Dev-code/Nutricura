@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NutriCura | Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/products.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/shop.js"></script>
+  <script defer src="js/three-scene.js"></script>
+</head>
+<body>
+<header></header>
+<main class="wrap section">
+<h1>Shop All</h1>
+<div class="filters">
+  <input type="search" aria-label="Search products" id="search" placeholder="Search products…">
+  <select id="category" aria-label="Category">
+    <option value="">All categories</option>
+    <option value="Seeds">Edible Seeds</option>
+    <option value="Fruits">Dry Fruits</option>
+  </select>
+  <select id="sort" aria-label="Sort by price">
+    <option value="">Sort by price</option>
+    <option value="1">Price low to high</option>
+    <option value="-1">Price high to low</option>
+  </select>
+</div>
+<div class="grid" id="results"></div>
+</main>
+<footer></footer>
+</body>
+</html>
+
